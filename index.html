@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Checkout Calculator</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Viance Zipphora C. Gelig">
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form name="checkout-form" action="checkout.html" onsubmit="return validateForm();">
+            <h2>Grocery Store</h2>
+
+            <label for="user">Name:</label>
+            <input type="text" name="user" id="user" required>
+
+            <br><br>
+
+            <label for="money">Amount of money for payment:</label>
+            <input type="number" name="money" id="money" min="0" required step="1">
+
+
+            <h3>What do you want to buy?</h3>
+
+            <label for="numberOfApple">Number of Apple/s:</label>
+            <input type="number" name="numberOfApple" id="numberOfApple" min="0" required step="1">
+
+            <br><br>
+
+            <label for="numberOfBanana">Number of Banana/s:</label>
+            <input type="number" name="numberOfBanana" id="numberOfBanana" min="0" required step="1">
+
+            <br><br><br>
+
+            <button type="submit">Submit:</button>
+            <button type="reset">Reset:</button>
+        </form>
+
+    <script src="index.js"></script>
+    </body>
+</html>
+
+
+    
